@@ -1,6 +1,6 @@
 ![Hi, I am Soumik](./assets/banner.jpg)
 
-Undergraduate researcher at Jadavpur University working across computational fluid dynamics, physics-informed machine learning, propulsion multiphysics, and AI engineering tooling.
+Undergraduate researcher at Jadavpur University working across computational fluid dynamics, physics-informed machine learning, propulsion multiphysics, and AI engineering tooling. I enjoy building and contributing to open source.
 
 [Website](https://blacknight-cloud12.github.io) · [LinkedIn](https://www.linkedin.com/in/soumik-ghosh-434164377) · [Email](mailto:soumikghosh30.03.07@gmail.com)
 
@@ -8,6 +8,7 @@ Undergraduate researcher at Jadavpur University working across computational flu
 
 ### What I Work With
 
+- **Open Source:** Building and contributing to open-source scientific, CFD, and engineering software (`OpenFOAM`, `SU2`, `MethodicConfigurator`, `heptapod`, and open `SKILL.md` modules)
 - **CFD & Multiphysics:** OpenFOAM (`simpleFoam`, `rhoCentralFoam`, `reactingFoam`), SU2, NASA CEA / RocketCEA, Cantera, ParaView, 2D conjugate heat transfer & thermo-elastic stress
 - **Scientific ML & Optimization:** PyTorch, LibTorch (C++ in-solver inference), JAX, SciPy, PINNs, Tensor Basis Neural Networks, conformal uncertainty quantification, SLSQP MDAO
 - **AI Agents & Tooling:** Autonomous engineering harnesses, streaming tool-use & QA/QC verification loops, MCP servers, `SKILL.md` agent workflows, Atlassian Forge & Rovo
