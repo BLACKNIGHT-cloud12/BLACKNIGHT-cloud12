@@ -11,7 +11,7 @@ Undergraduate researcher at Jadavpur University working across computational flu
 #### 1. [NeuroFoil](https://github.com/BLACKNIGHT-cloud12/NeuroFoil-Core) — *Sample Project*
 Automated OpenFOAM (`simpleFoam`, $k$-$\omega$ SST) 2D airfoil C-grid campaign and surrogate platform predicting aerodynamic forces ($R^2 = 0.966$ for $C_L$) and surface pressure $C_p(x)$ on unseen airfoils with split-conformal uncertainty quantification, aero-structural wingbox sizing, and an Electron + Three.js desktop interface.
 
-![NeuroFoil Holdout Surface Pressure](https://raw.githubusercontent.com/BLACKNIGHT-cloud12/NeuroFoil-Core/main/report/figures/fig_cp_holdout.png)
+![NeuroFoil 3D Wing Tunnel Test](./assets/neurofoil_wing_test.gif)
 
 #### 2. [ROCKET-X](https://github.com/BLACKNIGHT-cloud12/ROCKET-X)
 Multiphysics computational framework for liquid rocket propulsion spanning NASA CEA thermochemistry, Cantera kinetics, quasi-1D & 2D axisymmetric OpenFOAM CFD (`rhoCentralFoam` / `reactingFoam`), Bartz & 2D conjugate heat transfer, thermo-elastic stress, and surrogate-assisted SLSQP design optimization.
