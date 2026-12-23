@@ -1,4 +1,4 @@
-# Soumik Ghosh
+![Hi, I am Soumik](./assets/banner.jpg)
 
 Undergraduate researcher at Jadavpur University working across computational fluid dynamics, physics-informed machine learning, propulsion multiphysics, and AI engineering tooling.
 
