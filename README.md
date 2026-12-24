@@ -16,7 +16,7 @@ Automated OpenFOAM (`simpleFoam`, $k$-$\omega$ SST) 2D airfoil C-grid campaign a
 #### 2. [ROCKET-X](https://github.com/BLACKNIGHT-cloud12/ROCKET-X)
 Multiphysics computational framework for liquid rocket propulsion spanning NASA CEA thermochemistry, Cantera kinetics, quasi-1D & 2D axisymmetric OpenFOAM CFD (`rhoCentralFoam` / `reactingFoam`), Bartz & 2D conjugate heat transfer, thermo-elastic stress, and surrogate-assisted SLSQP design optimization.
 
-![ROCKET-X Rao Bell 1D vs 2D CFD](https://raw.githubusercontent.com/BLACKNIGHT-cloud12/ROCKET-X/main/reports/milestone-06/rao_bell_1d_vs_cfd.png)
+![ROCKET-X Plume Startup Simulation](./assets/rocketx_plume_simulation.gif)
 
 ---
 
