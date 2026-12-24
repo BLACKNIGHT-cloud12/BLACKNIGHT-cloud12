@@ -6,6 +6,16 @@ Undergraduate researcher at Jadavpur University working across computational flu
 
 ---
 
+### What I Work With
+
+- **Open Source:** Building and contributing to open-source scientific, CFD, and engineering software (`OpenFOAM`, `SU2`, `MethodicConfigurator`, `heptapod`, and open `SKILL.md` modules)
+- **CFD & Multiphysics:** OpenFOAM (`simpleFoam`, `rhoCentralFoam`, `reactingFoam`), SU2, NASA CEA / RocketCEA, Cantera, ParaView, 2D conjugate heat transfer & thermo-elastic stress
+- **Scientific ML & Optimization:** PyTorch, LibTorch (C++ in-solver inference), JAX, SciPy, PINNs, Tensor Basis Neural Networks, conformal uncertainty quantification, SLSQP MDAO
+- **AI Agents & Tooling:** Autonomous engineering harnesses, streaming tool-use & QA/QC verification loops, MCP servers, `SKILL.md` agent workflows, Atlassian Forge & Rovo
+- **Systems, Desktop & 3D Web:** C++, Python (`uv`, `pytest`), TypeScript / JavaScript, React, Electron, FastAPI, Streamlit, Three.js, Linux, Docker
+
+---
+
 ### Top Projects
 
 #### 1. [NeuroFoil](https://github.com/BLACKNIGHT-cloud12/NeuroFoil-Core) — *Sample Project*
@@ -39,16 +49,6 @@ Unsupervised aerodynamic shape and topology optimization governed directly by Na
 - [**ple-engineer-harness**](https://github.com/BLACKNIGHT-cloud12/ple-engineer-harness) — Autonomous engineering agent harness with streaming execution and independent QA/QC verification
 - [**Compliance-Guardian**](https://github.com/BLACKNIGHT-cloud12/Compliance-Guardian) — Atlassian Forge compliance & blast-radius analyzer using Teamwork Graph (Cypher), Rovo skills, and an MCP server
 - **3D & Web Agent Skills** — [`3d-physics-simulations`](https://github.com/BLACKNIGHT-cloud12/3d-physics-simulations) · [`3d-hero-interactions`](https://github.com/BLACKNIGHT-cloud12/3d-hero-interactions) · [`scroll-driven-3d-story`](https://github.com/BLACKNIGHT-cloud12/scroll-driven-3d-story) · [`ai-website-aesthetics`](https://github.com/BLACKNIGHT-cloud12/ai-website-aesthetics)
-
----
-
-### What I Work With
-
-- **Open Source:** Building and contributing to open-source scientific, CFD, and engineering software (`OpenFOAM`, `SU2`, `MethodicConfigurator`, `heptapod`, and open `SKILL.md` modules)
-- **CFD & Multiphysics:** OpenFOAM (`simpleFoam`, `rhoCentralFoam`, `reactingFoam`), SU2, NASA CEA / RocketCEA, Cantera, ParaView, 2D conjugate heat transfer & thermo-elastic stress
-- **Scientific ML & Optimization:** PyTorch, LibTorch (C++ in-solver inference), JAX, SciPy, PINNs, Tensor Basis Neural Networks, conformal uncertainty quantification, SLSQP MDAO
-- **AI Agents & Tooling:** Autonomous engineering harnesses, streaming tool-use & QA/QC verification loops, MCP servers, `SKILL.md` agent workflows, Atlassian Forge & Rovo
-- **Systems, Desktop & 3D Web:** C++, Python (`uv`, `pytest`), TypeScript / JavaScript, React, Electron, FastAPI, Streamlit, Three.js, Linux, Docker
 
 ---
 
