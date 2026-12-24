@@ -18,7 +18,7 @@ Undergraduate researcher at Jadavpur University working across computational flu
 
 ### Top Projects
 
-#### 1. [NeuroFoil](https://github.com/BLACKNIGHT-cloud12/NeuroFoil-Core) — *Sample Project*
+#### 1. [NeuroFoil](https://github.com/BLACKNIGHT-cloud12/NeuroFoil-Core) 
 Automated OpenFOAM (`simpleFoam`, $k$-$\omega$ SST) 2D airfoil C-grid campaign and surrogate platform predicting aerodynamic forces ($R^2 = 0.966$ for $C_L$) and surface pressure $C_p(x)$ on unseen airfoils with split-conformal uncertainty quantification, aero-structural wingbox sizing, and an Electron + Three.js desktop interface.
 
 ![NeuroFoil 3D Wing Tunnel Test](./assets/neurofoil_wing_test.gif)
