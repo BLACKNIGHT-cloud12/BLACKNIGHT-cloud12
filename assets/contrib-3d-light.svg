@@ -6,7 +6,7 @@
 </style>
 <rect x="0.5" y="0.5" width="879" height="429" rx="10" fill="#ffffff" stroke="#d0d7de"/>
 <text x="26" y="34" class="title" fill="#1f2328">526 contributions in the last year</text>
-<text x="26" y="53" class="sub" fill="#656d76">@BLACKNIGHT-cloud12 · 2025-12-28 to 2026-12-27 · peak 63/day</text>
+<text x="26" y="53" class="sub" fill="#656d76">@BLACKNIGHT-cloud12 · 2025-12-28 to 2026-12-28 · peak 63/day</text>
 <text x="724" y="33" class="lbl" fill="#656d76" text-anchor="end">Less</text>
 <rect x="732" y="24" width="11" height="11" rx="2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.5"/>
 <rect x="747" y="24" width="11" height="11" rx="2" fill="#9be9a8" stroke="#d8dee4" stroke-width="0.5"/>
@@ -394,4 +394,5 @@
 <g><title>2026-12-25: 3 contributions</title><polygon points="656.3,353.6 664.2,357.6 664.2,375.1 656.3,371.2" fill="#7cba86" stroke="#4a7051" stroke-width="0.35"/><polygon points="664.2,357.6 672.1,353.6 672.1,371.2 664.2,375.1" fill="#609068" stroke="#4a7051" stroke-width="0.35"/><polygon points="664.2,349.7 672.1,353.6 664.2,357.6 656.3,353.6" fill="#9be9a8" stroke="#4a7051" stroke-width="0.35"/></g>
 <g><title>2026-12-26: 2 contributions</title><polygon points="646.9,361.0 654.8,365.0 654.8,379.8 646.9,375.9" fill="#7cba86" stroke="#4a7051" stroke-width="0.35"/><polygon points="654.8,365.0 662.7,361.0 662.7,375.9 654.8,379.8" fill="#609068" stroke="#4a7051" stroke-width="0.35"/><polygon points="654.8,357.1 662.7,361.0 654.8,365.0 646.9,361.0" fill="#9be9a8" stroke="#4a7051" stroke-width="0.35"/></g>
 <g><title>2026-12-27: 0 contributions</title><polygon points="712.7,349.8 720.6,353.7 720.6,356.3 712.7,352.4" fill="#d8dadd" stroke="#d8dee4" stroke-width="0.4"/><polygon points="720.6,353.7 728.5,349.8 728.5,352.4 720.6,356.3" fill="#c8c9cc" stroke="#d8dee4" stroke-width="0.4"/><polygon points="720.6,345.9 728.5,349.8 720.6,353.7 712.7,349.8" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.4"/></g>
+<g><title>2026-12-28: 0 contributions</title><polygon points="703.3,354.5 711.2,358.4 711.2,361.0 703.3,357.1" fill="#d8dadd" stroke="#d8dee4" stroke-width="0.4"/><polygon points="711.2,358.4 719.1,354.5 719.1,357.1 711.2,361.0" fill="#c8c9cc" stroke="#d8dee4" stroke-width="0.4"/><polygon points="711.2,350.6 719.1,354.5 711.2,358.4 703.3,354.5" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.4"/></g>
 </svg>
